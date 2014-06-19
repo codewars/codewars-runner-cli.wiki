@@ -7,12 +7,12 @@ We support a small subset of commands that can be used to format output. They ar
 - `<FAILED::>`
 - `<ERROR::>`
 
-Prefixing a new line with these commands will cause that line to be formatted. Since each new STDOUT line is considered a new peace of data, if you wish to format multiple lines as one item (such as a multi line "passed" message), then you must replace all `\n` line feed characters with `<:BR:>`. 
+Prefixing a new line with these commands will cause that line to be formatted. Since each new STDOUT line is considered a new peace of data, if you wish to format multiple lines as one item (such as a multi line "passed" message), then you must escape all `\n` line feed characters. 
 
 For example, in Ruby, if you wanted to write a multi-line passed message:
 
 ```ruby
 def passed(msg)
-  puts "<PASSED::>#{msg.gsub("/n", "<:BR:>")}"
+  puts "<PASSED::>#{msg.gsub("/n", "//n")}"
 end
 ```
