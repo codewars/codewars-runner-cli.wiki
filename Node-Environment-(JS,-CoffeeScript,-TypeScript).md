@@ -1,0 +1,70 @@
+# Environment
+
+Code is executed within a Dockerized Ubuntu 14.04 container. 
+
+## JavaScript
+
+Node 0.10.33 and 6.0 are currently supported, each with the option of transpiling using Babel JS. Node 6.0 without babel is the recommended option due to it supporting most ES2015 features natively, and because it does not incur the additional transpilation performance penalty that Babel JS causes. 
+
+### 0.10.x Babel Plugins
+
+The following presets are included:
+- stage-1
+- react
+- es2015
+
+The following plugins are included:
+- angular2-annotations
+- transform-decorators-legacy
+- transform-class-properties
+- transform-flow-strip-types
+
+### 6.x Babel Plugins
+
+The following presets are included:
+- stage-1
+- node5
+- react
+
+The following plugins are included:
+- angular2-annotations
+- transform-decorators-legacy
+- transform-class-properties
+- transform-flow-strip-types
+
+### How different code sections are treated
+
+- The solution, test fixture and optional setup/preloaded code are all combined into a single file. The test fixture is wrapped within its own clojure.
+
+# Timeout
+
+The sandbox environment will timeout the code within 7 seconds. In the future, as Codewars expands its abilities, this limitation may be increased in order to handle more complex kata/code challenges. 
+
+# Node Packages
+
+The following packages have been installed:
+## Packages
+
+The following NPM packages are installed:
+
+- bluebird
+- js-yaml
+- baconjs
+- chai
+- chai-change
+- chai-factories
+- chai-spies
+- chai-subset
+- deku
+- mocha
+- redis
+- mongoose
+- mongodb
+- elasticsearch
+- expect
+- immutable
+- quickcheck
+- lodash
+- react
+- should
+- rx
