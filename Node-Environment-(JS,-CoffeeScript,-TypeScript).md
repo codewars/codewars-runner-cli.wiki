@@ -56,9 +56,6 @@ The sandbox environment will timeout the code within 7 seconds. In the future, a
 # Node Packages
 
 The following packages have been installed:
-## Packages
-
-The following NPM packages are installed:
 
 - bluebird
 - js-yaml
