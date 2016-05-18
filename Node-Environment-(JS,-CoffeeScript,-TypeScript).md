@@ -33,10 +33,13 @@ The following plugins are included:
 - transform-flow-strip-types
 
 ### How different JS code sections are treated
-
+a
 The solution, test fixture and optional setup/preloaded code are all combined into a single file. The test fixture is wrapped within its own clojure.
 
 ## CoffeeScript
+
+CoffeeScript 1.10.0 is supported, executed within Node 6.0.
+
 ### How different Coffee code sections are treated
 
 The solution, test fixture and optional setup/preloaded code are all combined into a single file. The test fixture is wrapped within its own clojure.
