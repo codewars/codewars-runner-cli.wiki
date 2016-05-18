@@ -32,9 +32,22 @@ The following plugins are included:
 - transform-class-properties
 - transform-flow-strip-types
 
-### How different code sections are treated
+### How different JS code sections are treated
 
-- The solution, test fixture and optional setup/preloaded code are all combined into a single file. The test fixture is wrapped within its own clojure.
+The solution, test fixture and optional setup/preloaded code are all combined into a single file. The test fixture is wrapped within its own clojure.
+
+## CoffeeScript
+### How different Coffee code sections are treated
+
+The solution, test fixture and optional setup/preloaded code are all combined into a single file. The test fixture is wrapped within its own clojure.
+
+## TypeScript
+
+Typescript 1.8 is supported. Only the Mocha test framework is available for testing. 
+
+### How different TypeScript code sections are treated
+
+The solution and optional setup/preloaded code are combined into one "solution" file. The test fixture is its own file, which automatically requires the solution file as `solution`. 
 
 # Timeout
 
@@ -68,3 +81,8 @@ The following NPM packages are installed:
 - react
 - should
 - rx
+- react
+- react-dom
+- brain
+- dclassify
+- natural
